@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CdBrenner.Core/CdBrenner.Core.csproj" />
+    <Project Path="src/CdBrenner/CdBrenner.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CdBrenner.SmokeTest/CdBrenner.SmokeTest.csproj" />
+  </Folder>
+</Solution>
